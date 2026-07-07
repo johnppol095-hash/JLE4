@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Jason Lauer Electrical, Reliable electrical services in Cabot, PA and 30+ surrounding cities. 15 years experience, 24/7 emergency service, free estimates." />
+  <title>Jason Lauer Electrical | Reliable Electrical Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============ CUSTOM LOADER ============ -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__core">
+      <svg class="bolt" viewBox="0 0 120 200" width="120" height="200" aria-hidden="true">
+        <path class="bolt__path" d="M70 10 L25 110 L58 110 L40 190 L100 80 L65 80 Z" />
+      </svg>
+      <div class="loader__spark"></div>
+    </div>
+    <div class="loader__brand">JASON&nbsp;LAUER&nbsp;ELECTRICAL</div>
+    <div class="loader__bar"><span class="loader__fill" id="loaderFill"></span></div>
+    <div class="loader__pct" id="loaderPct">0%</div>
+  </div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <a href="index.html" class="nav__logo">
+      <span class="nav__logo-mark" aria-hidden="true"></span>
+      <span>Jason&nbsp;Lauer<strong>Electrical</strong></span>
+    </a>
+    <nav class="nav__links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="faq.html">FAQ</a>
+      <a href="blog.html">Blog</a>
+      <a href="testimonials.html">Testimonials</a>
+      <a href="contact.html" class="nav__cta">Get a Free Estimate</a>
+    </nav>
+    <button class="nav__burger" id="burger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home">
+    <svg class="hero__wires" viewBox="0 0 1440 820" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g class="wires">
+        <path class="wire" d="M-40 150 C 240 90, 420 230, 700 170 S 1180 80, 1480 200"/>
+        <path class="wire" d="M-40 300 C 260 250, 520 380, 800 300 S 1240 220, 1480 330"/>
+        <path class="wire" d="M-40 470 C 300 420, 540 560, 860 470 S 1260 400, 1480 520"/>
+        <path class="wire" d="M-40 640 C 280 600, 560 720, 880 640 S 1280 580, 1480 700"/>
+        <path class="wire" d="M300 -40 C 360 180, 260 360, 360 540 S 460 800, 420 900"/>
+        <path class="wire" d="M1040 -40 C 1100 200, 980 380, 1080 560 S 1180 820, 1140 900"/>
+      </g>
+      <g class="pulses">
+        <path class="pulse" pathLength="1000" style="--dur:5.5s;--delay:0s"   d="M-40 150 C 240 90, 420 230, 700 170 S 1180 80, 1480 200"/>
+        <path class="pulse" pathLength="1000" style="--dur:7s;--delay:1.2s"   d="M-40 300 C 260 250, 520 380, 800 300 S 1240 220, 1480 330"/>
+        <path class="pulse" pathLength="1000" style="--dur:6s;--delay:2.4s"   d="M-40 470 C 300 420, 540 560, 860 470 S 1260 400, 1480 520"/>
+        <path class="pulse" pathLength="1000" style="--dur:8s;--delay:.6s"    d="M-40 640 C 280 600, 560 720, 880 640 S 1280 580, 1480 700"/>
+        <path class="pulse" pathLength="1000" style="--dur:6.5s;--delay:3s"   d="M300 -40 C 360 180, 260 360, 360 540 S 460 800, 420 900"/>
+        <path class="pulse" pathLength="1000" style="--dur:7.5s;--delay:1.8s" d="M1040 -40 C 1100 200, 980 380, 1080 560 S 1180 820, 1140 900"/>
+      </g>
+      <g class="nodes">
+        <circle class="node" cx="700" cy="170" r="3" style="--ndelay:.2s"/>
+        <circle class="node" cx="800" cy="300" r="3" style="--ndelay:1s"/>
+        <circle class="node" cx="860" cy="470" r="3" style="--ndelay:1.7s"/>
+        <circle class="node" cx="880" cy="640" r="3" style="--ndelay:2.3s"/>
+        <circle class="node" cx="360" cy="540" r="3" style="--ndelay:.7s"/>
+        <circle class="node" cx="1080" cy="560" r="3" style="--ndelay:2.9s"/>
+        <circle class="node" cx="420" cy="230" r="3" style="--ndelay:1.4s"/>
+        <circle class="node" cx="1180" cy="120" r="3" style="--ndelay:3.4s"/>
+      </g>
+    </svg>
+    <div class="hero__glow"></div>
+    <div class="hero__inner">
+      <p class="hero__eyebrow reveal"><span class="hero__dot"></span> Available 24/7 · Licensed &amp; Insured</p>
+      <h1 class="hero__title reveal">
+        Cabot's Trusted Electrician for
+        <span class="hero__title-accent">Repairs, Installs &amp; Upgrades</span>
+      </h1>
+      <p class="hero__sub reveal">
+        Reliable electrical services, whenever you need them. From quick repairs and safety
+        inspections to full installations and upgrades, serving Cabot, PA and 30+ surrounding
+        cities with certified, experienced electricians.
+      </p>
+      <div class="hero__actions reveal">
+        <a href="contact.html" class="btn btn--primary">Request a Free Estimate</a>
+        <a href="tel:7243336281" class="btn btn--ghost"><span class="ic ic-phone btn__ico"></span> Call 724-333-6281</a>
+      </div>
+      <ul class="hero__trust reveal">
+        <li>Licensed &amp; Insured</li>
+        <li>Free Estimates</li>
+        <li>24/7 Emergency Service</li>
+        <li>15 Years Experience</li>
+      </ul>
+      <div class="hero__stats reveal">
+        <div class="stat"><span class="stat__num" data-count="15">0</span><span class="stat__label">Years Experience</span></div>
+        <div class="stat"><span class="stat__num" data-count="30" data-suffix="+">0</span><span class="stat__label">Cities Served</span></div>
+        <div class="stat"><span class="stat__num" data-count="24" data-suffix="/7">0</span><span class="stat__label">Emergency Service</span></div>
+        <div class="stat"><span class="stat__num" data-count="2" data-suffix="+">0</span><span class="stat__label">Certifications</span></div>
+      </div>
+    </div>
+    <a href="#services" class="hero__scroll" aria-label="Scroll down">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="services" id="services">
+    <div class="section-head reveal">
+      <span class="section-head__tag">What We Do</span>
+      <h2 class="section-head__title">Full-Service Electrical Work</h2>
+      <p class="section-head__lead">Residential, commercial, and industrial, handled with quality workmanship and clear communication.</p>
+    </div>
+    <div class="services__grid">
+      <a class="service-link reveal" href="service-electrical-repairs.html">
+        <article class="service" tabindex="0">
+          <div class="service__icon"><span class="ic ic-wrench"></span></div>
+          <h3>Electrical Repairs</h3>
+          <p>Fast, reliable diagnosis and repair of outlets, breakers, flickering lights, and faulty wiring.</p>
+          <span class="service__more">Learn more →</span>
+        </article>
+      </a>
+      <a class="service-link reveal" href="service-light-plumbing.html">
+        <article class="service" tabindex="0">
+          <div class="service__icon"><span class="ic ic-droplet"></span></div>
+          <h3>Light Plumbing Work</h3>
+          <p>Handy help with minor plumbing tasks and fixture work, often alongside your electrical project.</p>
+          <span class="service__more">Learn more →</span>
+        </article>
+      </a>
+      <a class="service-link reveal" href="service-commercial-industrial.html">
+        <article class="service" tabindex="0">
+          <div class="service__icon"><span class="ic ic-building"></span></div>
+          <h3>Commercial &amp; Industrial Electrical Work</h3>
+          <p>Dependable electrical solutions built for the demands of commercial and industrial environments.</p>
+          <span class="service__more">Learn more →</span>
+        </article>
+      </a>
+      <a class="service-link reveal" href="service-generator-installation.html">
+        <article class="service" tabindex="0">
+          <div class="service__icon"><span class="ic ic-power"></span></div>
+          <h3>Generator Installation</h3>
+          <p>Keep the power on when it matters most with a professionally installed backup generator system.</p>
+          <span class="service__more">Learn more →</span>
+        </article>
+      </a>
+      <a class="service-link reveal" href="service-parking-lot-lighting.html">
+        <article class="service" tabindex="0">
+          <div class="service__icon"><span class="ic ic-lamp"></span></div>
+          <h3>Parking Lot Lighting Repair &amp; Upgrades</h3>
+          <p>Keep your property safe, bright, and welcoming with reliable parking lot lighting.</p>
+          <span class="service__more">Learn more →</span>
+        </article>
+      </a>
+      <a class="service-link reveal" href="service-digital-sign.html">
+        <article class="service" tabindex="0">
+          <div class="service__icon"><span class="ic ic-monitor"></span></div>
+          <h3>Digital Sign Maintenance &amp; Repair</h3>
+          <p>Quick, clean repair and upkeep to keep your signage bright, visible, and working.</p>
+          <span class="service__more">Learn more →</span>
+        </article>
+      </a>
+      <a class="service-link reveal is-extra" href="service-lighting-installation.html">
+        <article class="service" tabindex="0">
+          <div class="service__icon"><span class="ic ic-bulb"></span></div>
+          <h3>Lighting Installation &amp; Upgrades</h3>
+          <p>Modern, energy-efficient lighting installs and upgrades for homes and businesses, in and out.</p>
+          <span class="service__more">Learn more →</span>
+        </article>
+      </a>
+      <a class="service-link reveal is-extra" href="service-wiring-rewiring.html">
+        <article class="service" tabindex="0">
+          <div class="service__icon"><span class="ic ic-plug"></span></div>
+          <h3>Wiring &amp; Rewiring</h3>
+          <p>Safe new wiring and full rewiring to bring older homes and additions up to modern code.</p>
+          <span class="service__more">Learn more →</span>
+        </article>
+      </a>
+      <a class="service-link reveal is-extra" href="service-panel-upgrades.html">
+        <article class="service" tabindex="0">
+          <div class="service__icon"><span class="ic ic-panel"></span></div>
+          <h3>Electrical Panel Upgrades</h3>
+          <p>Upgrade outdated panels for more capacity, fewer trips, and safer power throughout your property.</p>
+          <span class="service__more">Learn more →</span>
+        </article>
+      </a>
+      <a class="service-link reveal is-extra" href="service-surge-protection.html">
+        <article class="service" tabindex="0">
+          <div class="service__icon"><span class="ic ic-shield"></span></div>
+          <h3>Surge Protection Installation</h3>
+          <p>Whole-home surge protection to shield your appliances and electronics from damaging spikes.</p>
+          <span class="service__more">Learn more →</span>
+        </article>
+      </a>
+      <a class="service-link reveal is-extra" href="service-emergency.html">
+        <article class="service" tabindex="0">
+          <div class="service__icon"><span class="ic ic-alert"></span></div>
+          <h3>Emergency Electrical Services</h3>
+          <p>24/7 emergency response for outages, sparks, burning smells, and other urgent electrical issues.</p>
+          <span class="service__more">Learn more →</span>
+        </article>
+      </a>
+    </div>
+    <div class="services__actions reveal">
+      <button type="button" class="btn btn--primary" id="svcMore" aria-expanded="false">Show more services</button>
+      <a href="services.html" class="services__all">View all services →</a>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about" id="about">
+    <div class="about__inner">
+      <div class="about__media reveal">
+        <div class="about__card">
+          <div class="about__big">13+</div>
+          <div class="about__big-label">Years Powering<br>the Community</div>
+          <ul class="about__checks">
+            <li>Certified &amp; experienced electricians</li>
+            <li>24/7 emergency availability</li>
+            <li>Free estimates</li>
+            <li>Clean, respectful workmanship</li>
+          </ul>
+        </div>
+      </div>
+      <div class="about__text reveal">
+        <span class="section-head__tag">About Us</span>
+        <h2 class="section-head__title">Electrical you can count on, day or night</h2>
+        <p>Based in Cabot, Pennsylvania, Jason Lauer Electrical provides a complete range of electrical solutions, from quick repairs and safety inspections to full installations and upgrades. With 15 years of experience, our work is grounded in four things:</p>
+        <div class="about__values">
+          <div class="value"><strong>Safety First</strong><span>Every job done to code, with safety as the priority.</span></div>
+          <div class="value"><strong>Quality Workmanship</strong><span>Done right the first time, built to last.</span></div>
+          <div class="value"><strong>Clear Communication</strong><span>We explain everything, so you're never in the dark.</span></div>
+          <div class="value"><strong>Dependable Service</strong><span>Reliable help whenever you need it, even at 2am.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICE AREAS ============ -->
+  <section class="areas" id="areas">
+    <div class="section-head reveal">
+      <span class="section-head__tag">Where We Work</span>
+      <h2 class="section-head__title">Serving Cabot &amp; 30+ Surrounding Cities</h2>
+      <p class="section-head__lead">Proudly serving Western Pennsylvania. A few of the communities we cover:</p>
+    </div>
+    <div class="areas__chips reveal">
+      <span>Cabot</span><span>Saxonburg</span><span>Freeport</span><span>Butler</span>
+      <span>Sarver</span><span>Tarentum</span><span>Natrona Heights</span><span>Gibsonia</span>
+      <span>Mars</span><span>Renfrew</span><span>Chicora</span><span>Worthington</span>
+      <span>Kittanning</span><span>Ford City</span><span>Lower Burrell</span><span>New Kensington</span>
+      <span class="areas__more">+ many more</span>
+    </div>
+  </section>
+
+  <!-- ============ REVIEWS ============ -->
+  <section class="reviews" id="reviews">
+    <div class="section-head reveal">
+      <span class="section-head__tag">Reviews</span>
+      <h2 class="section-head__title">What Our Customers Say</h2>
+    </div>
+    <div class="reviews__grid">
+      <figure class="review reveal">
+        <div class="review__stars">★★★★★</div>
+        <blockquote>"The repair was quick, and they explained everything clearly. Our digital sign was back up in no time."</blockquote>
+        <figcaption><strong>John</strong> · Saxonburg, PA</figcaption>
+      </figure>
+      <figure class="review reveal">
+        <div class="review__stars">★★★★★</div>
+        <blockquote>"Excellent quality work and they left everything spotless. You'd never know they were here, except now everything works perfectly."</blockquote>
+        <figcaption><strong>Emily</strong> · Freeport, PA</figcaption>
+      </figure>
+      <figure class="review reveal">
+        <div class="review__stars">★★★★★</div>
+        <blockquote>"Fast circuit repair and they walked me through exactly what was wrong. Honest, clear, and dependable."</blockquote>
+        <figcaption><strong>Michael</strong> · Cabot, PA</figcaption>
+      </figure>
+    </div>
+    <div style="text-align:center;margin-top:42px" class="reveal">
+      <a href="testimonials.html" class="btn btn--ghost">Read More Reviews</a>
+    </div>
+  </section>
+
+  <!-- ============ FAQ PREVIEW ============ -->
+  <section class="faq-preview">
+    <div class="section-head reveal">
+      <span class="section-head__tag">Got Questions?</span>
+      <h2 class="section-head__title">Frequently Asked Questions</h2>
+    </div>
+    <div class="faq">
+      <div class="faq__item reveal">
+        <button class="faq__q">What areas do you serve?</button>
+        <div class="faq__a"><p>We're based in Cabot, Pennsylvania and proudly serve over 30 surrounding cities, including Saxonburg, Freeport, Butler, Sarver, and many more.</p></div>
+      </div>
+      <div class="faq__item reveal">
+        <button class="faq__q">Do you offer free estimates?</button>
+        <div class="faq__a"><p>Yes. We provide free estimates so you know exactly what to expect before any work begins, with clear, competitive rates and no hidden fees.</p></div>
+      </div>
+      <div class="faq__item reveal">
+        <button class="faq__q">Do you offer emergency services?</button>
+        <div class="faq__a"><p>Yes. Our team is available 24/7 for outages, sparks, burning smells, and other urgent electrical hazards.</p></div>
+      </div>
+      <div class="faq__item reveal">
+        <button class="faq__q">Are you licensed and insured?</button>
+        <div class="faq__a"><p>Yes. We are licensed, insured, and certified professionals with 15 years of experience, committed to safe, code-compliant work.</p></div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:42px" class="reveal">
+      <a href="faq.html" class="btn btn--primary">See All FAQs</a>
+    </div>
+  </section>
+
+  <!-- ============ BLOG PREVIEW ============ -->
+  <section class="blog-preview">
+    <div class="section-head reveal">
+      <span class="section-head__tag">Read About Electricity</span>
+      <h2 class="section-head__title">From Our Blog</h2>
+      <p class="section-head__lead">Practical tips and guides to help you keep your home safe, efficient, and powered up.</p>
+    </div>
+    <div class="blog-grid">
+      <a class="blog-card reveal" href="blog-electrical-inspection.html">
+        <div class="blog-card__img"><span class="bic ic-search"></span></div>
+        <div class="blog-card__body">
+          <span class="blog-card__date">August 29, 2024</span>
+          <h3>How to Prepare for an Electrical Inspection</h3>
+          <p>Ensure your home passes an electrical inspection with these helpful preparation tips.</p>
+          <span class="blog-card__more">Read more →</span>
+        </div>
+      </a>
+      <a class="blog-card reveal" href="blog-common-problems.html">
+        <div class="blog-card__img"><span class="bic ic-alert"></span></div>
+        <div class="blog-card__body">
+          <span class="blog-card__date">August 26, 2024</span>
+          <h3>5 Common Electrical Problems and How to Prevent Them</h3>
+          <p>Learn how to spot and prevent the most common electrical issues in your home.</p>
+          <span class="blog-card__more">Read more →</span>
+        </div>
+      </a>
+      <a class="blog-card reveal" href="blog-led-lighting.html">
+        <div class="blog-card__img"><span class="bic ic-bulb"></span></div>
+        <div class="blog-card__body">
+          <span class="blog-card__date">July 15, 2024</span>
+          <h3>The Benefits of Upgrading to LED Lighting</h3>
+          <p>Discover why upgrading to LED lighting is one of the best investments for your home.</p>
+          <span class="blog-card__more">Read more →</span>
+        </div>
+      </a>
+    </div>
+    <div style="text-align:center;margin-top:42px" class="reveal">
+      <a href="blog.html" class="btn btn--primary">Visit the Blog</a>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact" id="contact">
+    <div class="contact__inner">
+      <div class="contact__info reveal">
+        <span class="section-head__tag">Get In Touch</span>
+        <h2 class="section-head__title">Ready when you are, 24/7</h2>
+        <p>Free estimates, fast response, and clear answers. Reach out and we'll get you taken care of.</p>
+        <ul class="contact__list">
+          <li><span class="contact__ico"><span class="ic ic-phone"></span></span><a href="tel:7243336281">724-333-6281</a></li>
+          <li><span class="contact__ico"><span class="ic ic-mail"></span></span><a href="mailto:Lauerj321@gmail.com">Lauerj321@gmail.com</a></li>
+          <li><span class="contact__ico"><span class="ic ic-pin"></span></span><span>Cabot, Pennsylvania</span></li>
+          <li><span class="contact__ico"><span class="ic ic-clock"></span></span><span>24/7 Emergency Availability</span></li>
+        </ul>
+      </div>
+      <form class="contact__form reveal" id="contactForm" novalidate>
+        <div class="field">
+          <input type="text" id="name" name="name" required placeholder=" " />
+          <label for="name">Your Name</label>
+        </div>
+        <div class="field">
+          <input type="tel" id="phone" name="phone" required placeholder=" " />
+          <label for="phone">Phone Number</label>
+        </div>
+        <div class="field">
+          <input type="email" id="email" name="email" placeholder=" " />
+          <label for="email">Email (optional)</label>
+        </div>
+        <div class="field">
+          <textarea id="message" name="message" rows="4" required placeholder=" "></textarea>
+          <label for="message">How can we help?</label>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">Request Free Estimate</button>
+        <p class="contact__note" id="formNote" hidden>✔ Thanks! This demo form doesn't send yet, call or email and we'll respond fast.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <span class="nav__logo-mark" aria-hidden="true"></span> Jason Lauer Electrical
+      </div>
+      <p>Reliable electrical services for Cabot, PA and 30+ surrounding communities.</p>
+      <nav class="footer__nav">
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="faq.html">FAQ</a>
+        <a href="blog.html">Blog</a>
+        <a href="testimonials.html">Testimonials</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span id="year"></span> Jason Lauer Electrical. All rights reserved.</span>
+      <span class="footer__contact"><a href="tel:7243336281">724-333-6281</a> · <a href="mailto:Lauerj321@gmail.com">Lauerj321@gmail.com</a></span>
+    </div>
+  </footer>
+
+  <a href="tel:7243336281" class="float-call" aria-label="Call now"></a>
+
+  <script src="script.js"></script>
+</body>
+</html>

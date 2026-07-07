@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Jason Lauer Electrical in Cabot, PA. Call 724-333-6281, email Lauerj321@gmail.com, or send us a message. Available 24/7." />
+  <title>Contact | Jason Lauer Electrical</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="fade-page">
+  <div class="toploader"></div>
+
+  <header class="nav" id="nav">
+    <a href="index.html" class="nav__logo"><span class="nav__logo-mark" aria-hidden="true"></span><span>Jason&nbsp;Lauer<strong>Electrical</strong></span></a>
+    <nav class="nav__links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a><a href="services.html">Services</a><a href="faq.html">FAQ</a>
+      <a href="blog.html">Blog</a><a href="testimonials.html">Testimonials</a>
+      <a href="contact.html" class="nav__cta">Get a Free Estimate</a>
+    </nav>
+    <button class="nav__burger" id="burger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </header>
+
+  <section class="page-hero">
+    <div class="page-hero__inner">
+      <p class="breadcrumb"><a href="index.html">Home</a> / Contact</p>
+      <h1>Contact Us</h1>
+      <p class="page-hero__sub">Get in touch via phone, email, or our form, whichever you prefer. We'll connect with you promptly to assist with your electrical issues.</p>
+    </div>
+  </section>
+
+  <section class="contact">
+    <div class="contact__inner">
+      <div class="contact__info reveal">
+        <span class="section-head__tag">Where to find us</span>
+        <h2 class="section-head__title">Available 24/7</h2>
+        <p>Based in Cabot, Pennsylvania, serving 30+ surrounding cities. Reach out any time, we respond fast.</p>
+        <ul class="contact__list">
+          <li><span class="contact__ico"><span class="ic ic-phone"></span></span><a href="tel:7243336281">724-333-6281</a></li>
+          <li><span class="contact__ico"><span class="ic ic-mail"></span></span><a href="mailto:Lauerj321@gmail.com">Lauerj321@gmail.com</a></li>
+          <li><span class="contact__ico"><span class="ic ic-pin"></span></span><a href="https://maps.google.com/?q=Cabot,Pennsylvania" target="_blank" rel="noopener">Cabot, Pennsylvania</a></li>
+          <li><span class="contact__ico"><span class="ic ic-clock"></span></span><span>Available 24/7 · Emergency service</span></li>
+        </ul>
+      </div>
+      <form class="contact__form reveal" id="contactForm" action="https://api.web3forms.com/submit" method="POST" novalidate>
+        <!-- Get a free access key at https://web3forms.com — verify Lauerj321@gmail.com, then paste the key below. -->
+        <input type="hidden" name="access_key" value="ccd29922-bc7d-421a-abc0-148a8a816fcf" />
+        <input type="hidden" name="subject" value="New website contact request — Jason Lauer Electrical" />
+        <input type="hidden" name="from_name" value="Jason Lauer Electrical website" />
+        <!-- Honeypot spam trap; real users leave this empty. -->
+        <input type="checkbox" name="botcheck" class="hidden" style="display:none" tabindex="-1" autocomplete="off" />
+        <div class="field">
+          <input type="text" id="name" name="name" required placeholder=" " />
+          <label for="name">Your Name</label>
+        </div>
+        <div class="field">
+          <input type="tel" id="phone" name="phone" required placeholder=" " />
+          <label for="phone">Phone Number</label>
+        </div>
+        <div class="field">
+          <input type="email" id="email" name="email" placeholder=" " />
+          <label for="email">Email (optional)</label>
+        </div>
+        <div class="field">
+          <textarea id="message" name="message" rows="4" required placeholder=" "></textarea>
+          <label for="message">How can we help?</label>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+        <p class="contact__note" id="formNote" hidden>✔ Thanks! Your message is on its way, we'll respond fast.</p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand"><span class="nav__logo-mark" aria-hidden="true"></span> Jason Lauer Electrical</div>
+      <p>Reliable electrical services for Cabot, PA and 30+ surrounding communities.</p>
+      <nav class="footer__nav">
+        <a href="about.html">About</a><a href="services.html">Services</a><a href="faq.html">FAQ</a>
+        <a href="blog.html">Blog</a><a href="testimonials.html">Testimonials</a><a href="contact.html">Contact</a>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span id="year"></span> Jason Lauer Electrical. All rights reserved.</span>
+      <span class="footer__contact"><a href="tel:7243336281">724-333-6281</a> · <a href="mailto:Lauerj321@gmail.com">Lauerj321@gmail.com</a></span>
+    </div>
+  </footer>
+  <a href="tel:7243336281" class="float-call" aria-label="Call now"></a>
+  <script src="script.js"></script>
+</body>
+</html>
